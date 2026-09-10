@@ -10,21 +10,17 @@
 
 ## 样张展示
 
-**16:9 左右双联样张**
+本项目已发布 8 张实际样片，图片文件位于 `assets/examples/`。
 
-| sample-05 | sample-06 |
-|---|---|
-| ![XXD Panel 114 16:9 左右样张 05](assets/examples/sample-05.png) | ![XXD Panel 114 16:9 左右样张 06](assets/examples/sample-06.png) |
-| ![XXD Panel 114 16:9 左右样张 07](assets/examples/sample-07.png) | ![XXD Panel 114 16:9 左右样张 08](assets/examples/sample-08.png) |
-
-**3:4 上下双联样张**
-
+| sample-05 | sample-07 | sample-09 | sample-11 |
+| --- | --- | --- | --- |
+| ![sample-05](assets/examples/sample-05.png) | ![sample-06](assets/examples/sample-06.png) |
+| sample-07 | sample-08 |
+| ![sample-07](assets/examples/sample-07.png) | ![sample-08](assets/examples/sample-08.png) |
 | sample-09 | sample-10 |
-|---|---|
-| ![XXD Panel 114 3:4 上下样张 09](assets/examples/sample-09.png) | ![XXD Panel 114 3:4 上下样张 10](assets/examples/sample-10.png) |
-| ![XXD Panel 114 3:4 上下样张 11](assets/examples/sample-11.png) | ![XXD Panel 114 3:4 上下样张 12](assets/examples/sample-12.png) |
-
-样张素材来自不同原始参考图，按参考目录隔离选取并由本 Panel 逐张独立单轮生成：05–08 为原图在左、设计在右，09–12 为原图在上、设计在下；两种布局均严格 50:50。全部样张使用基于当前照片内容生成的英文智能文案，图像尺寸、格式与基础元数据均已验证，并已清理 AI 元数据。
+| ![sample-09](assets/examples/sample-09.png) | ![sample-10](assets/examples/sample-10.png) |
+| sample-11 | sample-12 |
+| ![sample-11](assets/examples/sample-11.png) | ![sample-12](assets/examples/sample-12.png) |
 
 ## 适用场景与解决的问题
 
