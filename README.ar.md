@@ -39,6 +39,22 @@
 - **وضّح منطقتي الواقع والتصميم:** في العلوي-السفلي أو اليسار-يمين، اذكر أي منطقة تحتفظ بالصورة وأيها يعاد تصميمها؛ وفي التصميم فقط والخلفيات اذكر أن اللوحة كلها يعاد تصميمها.
 - **اختبر صورة واحدة قبل المعالجة الدفعية:** أكّد النمط والنسبة والنص واللغة على صورة واحدة، ثم استخدم الإعدادات نفسها لمجلد كامل؛ غيّر متغيراً واحداً في كل جولة.
 
+## البدء
+
+```bash
+git clone https://github.com/nevertoday/xxd-panel-114.git
+mkdir -p ~/.codex/skills
+ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
+```
+
+يمكنك أيضًا تثبيته مباشرة باستخدام `npx skills`:
+
+```bash
+npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
+```
+
+يجلب الأمر المستودع من GitHub ويثبت الـ Skill ذي الاسم نفسه. للتثبيت العام في Codex أضف `--global --agent codex --yes`. أعد تشغيل جلسة الوكيل ثم استدعِ `$xxd-panel-114`.
+
 ## التوجيه الأصلي · خمس لغات
 
 [简体中文](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md)
@@ -69,22 +85,6 @@
 - `left-right`: الصورة الأصلية إلى اليسار والتصميم إلى اليمين، بنسبة 50% لكل منهما، من دون تدوير إلى تكوين علوي–سفلي.
 - `design-only`: تعرض اللوحة الكاملة ترجمة هذا Panel فقط، وتبقى الصورة مرجعًا لا يظهر.
 - `wallpaper-pack`: أنشئ لوحة كاملة لكل جهاز؛ في الحزمة المترابطة أنشئ مرساة من الأصل ثم أعد التركيب لكل جهاز بصورة مستقلة.
-
-## البدء
-
-```bash
-git clone https://github.com/nevertoday/xxd-panel-114.git
-mkdir -p ~/.codex/skills
-ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
-```
-
-يمكنك أيضًا تثبيته مباشرة باستخدام `npx skills`:
-
-```bash
-npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
-```
-
-يجلب الأمر المستودع من GitHub ويثبت الـ Skill ذي الاسم نفسه. للتثبيت العام في Codex أضف `--global --agent codex --yes`. أعد تشغيل جلسة الوكيل ثم استدعِ `$xxd-panel-114`.
 
 <!-- xxd-readme-ads:start -->
 ## عن XXD

@@ -39,6 +39,22 @@
 - **写真領域とデザイン領域を伝える：** 上下・左右では写真を残す側と再設計する側を指定し、デザインのみ・壁紙では全画面を再設計すると伝えます。
 - **一枚で試してから一括処理する：** モード、比率、文字、言語を一枚で確認し、同じ設定をフォルダに適用します。比較しやすいよう一度に一つだけ変更します。
 
+## 使い始める
+
+```bash
+git clone https://github.com/nevertoday/xxd-panel-114.git
+mkdir -p ~/.codex/skills
+ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
+```
+
+`npx skills` でも直接インストールできます：
+
+```bash
+npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
+```
+
+GitHub から取得して同名の Skill をインストールします。ユーザー単位の Codex へ入れる場合は `--global --agent codex --yes` を追加してください。Agent セッションを再起動してから `$xxd-panel-114` を呼び出します。
+
 ## 原始プロンプト · 5言語
 
 [简体中文](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md)
@@ -83,22 +99,6 @@
 - `left-right`：元写真を左、デザインを右に置き、各50%。上下構成へ回転しません。
 - `design-only`：全面を本 Panel の翻訳デザインとし、写真は参照だけにします。
 - `wallpaper-pack`：端末ごとに完全なキャンバスを生成します。連動型は元写真からアンカーを作り、端末ごとに独立再構成します。
-
-## 使い始める
-
-```bash
-git clone https://github.com/nevertoday/xxd-panel-114.git
-mkdir -p ~/.codex/skills
-ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
-```
-
-`npx skills` でも直接インストールできます：
-
-```bash
-npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
-```
-
-GitHub から取得して同名の Skill をインストールします。ユーザー単位の Codex へ入れる場合は `--global --agent codex --yes` を追加してください。Agent セッションを再起動してから `$xxd-panel-114` を呼び出します。
 
 <!-- xxd-readme-ads:start -->
 ## XXD について

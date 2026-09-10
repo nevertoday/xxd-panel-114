@@ -39,6 +39,22 @@
 - **사진 영역과 디자인 영역을 설명하세요:** 상하·좌우에서는 사진을 남길 쪽과 다시 디자인할 쪽을 말하고, 순수 디자인·배경화면은 전체 캔버스를 다시 설계한다고 알려 주세요.
 - **한 장을 먼저 시험한 뒤 일괄 처리하세요:** 모드, 비율, 텍스트, 언어를 한 장에서 확인하고 같은 설정을 폴더에 적용합니다. 비교를 위해 한 번에 한 변수만 바꾸세요.
 
+## 시작하기
+
+```bash
+git clone https://github.com/nevertoday/xxd-panel-114.git
+mkdir -p ~/.codex/skills
+ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
+```
+
+`npx skills`로도 바로 설치할 수 있습니다:
+
+```bash
+npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
+```
+
+GitHub에서 저장소를 받아 같은 이름의 Skill을 설치합니다. 사용자 전역 Codex에 설치하려면 `--global --agent codex --yes`를 추가하세요. Agent 세션을 다시 시작한 뒤 `$xxd-panel-114`를 호출합니다.
+
 ## 원본 프롬프트 · 5개 언어
 
 [简体中文](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md)
@@ -69,22 +85,6 @@
 - `left-right`: 원본 사진 왼쪽, 디자인 오른쪽, 각각 정확히 50%; 상하 구도로 회전하지 않습니다.
 - `design-only`: 전체 캔버스에 이 Panel의 디자인만 표시하고 사진은 참고로만 사용합니다.
 - `wallpaper-pack`: 기기별 완전한 캔버스를 생성합니다. 연결형은 원본에서 앵커를 만든 뒤 기기마다 독립 재구성합니다.
-
-## 시작하기
-
-```bash
-git clone https://github.com/nevertoday/xxd-panel-114.git
-mkdir -p ~/.codex/skills
-ln -s "$(pwd)/xxd-panel-114" ~/.codex/skills/xxd-panel-114
-```
-
-`npx skills`로도 바로 설치할 수 있습니다:
-
-```bash
-npx skills add https://github.com/nevertoday/xxd-panel-114 --skill xxd-panel-114
-```
-
-GitHub에서 저장소를 받아 같은 이름의 Skill을 설치합니다. 사용자 전역 Codex에 설치하려면 `--global --agent codex --yes`를 추가하세요. Agent 세션을 다시 시작한 뒤 `$xxd-panel-114`를 호출합니다.
 
 <!-- xxd-readme-ads:start -->
 ## XXD 소개
