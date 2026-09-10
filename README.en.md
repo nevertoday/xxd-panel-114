@@ -30,6 +30,15 @@ Sample sources come from different original reference images, are isolated by re
 
 For posters, covers, social content, wallpapers, or independent publications, Panel 114 first understands the photograph’s most memorable core theme, relationships between subjects, structural flow, emotional atmosphere, and visual metaphor. It then translates that reading into a pastel hand-drawn doodle illustration with retro paper texture. It avoids the stiffness of object-by-object redraws, the suffocation of a filled frame, an overly digital finish, and muddy retro colour.
 
+## Usage tips
+
+- **Start with one clear photo:** choose a source whose subject, action, and relationships are easy to recognize before choosing the delivery format.
+- **Join the parameters in one sentence:** say “top-bottom / left-right / design-only + 16:9 / 3:4 / phone wallpaper”; you can also name desktop, tablet, or smartwatch sizes.
+- **State what must stay:** identify the people, objects, actions, relationships, and copy to preserve, while leaving room for the style to design the layout.
+- **Choose a text mode:** let the model write from the image, lock exact wording with `--text exact --copy`, or remove text completely with `--text none`.
+- **Clarify reality and design regions:** for top-bottom or left-right, say which region keeps the photograph and which region is redesigned; for design-only and wallpapers, say that the whole canvas is redesigned.
+- **Test one image before batching:** confirm mode, ratio, text, and language on one source, then reuse the settings for a folder; change one variable per iteration.
+
 ## Original prompt · five languages
 
 [简体中文](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md)
@@ -45,12 +54,6 @@ The Chinese file preserves the supplied original prompt word for word and is the
 | Keep the photograph recognisable without copying every object | Understand theme, relations, flow, mood, and metaphor, then retain only essential structure and memory points. |
 | A scrapbook feeling rather than a children’s illustration | Irregular hand lines, dry pastel grain, real paper texture, and restrained editorial layout. |
 | Room to breathe | A small seal-like motif and generous intentional negative space create pause, space, and asymmetrical balance. |
-
-## How it becomes a finished image
-
-```text
-Understand theme and relations → remove irrelevant detail → distil structural flow and visual memory → recombine doodles, paper pieces, and pastel crayon → finish with paper grain, seal scale, intentional negative space, and typewriter-like microtype
-```
 
 ## Recognisable output signature
 
