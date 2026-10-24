@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 114｜Retro Pastel Scrapbook Doodles: rebuilds the core subject and mood of a photo as a pastel hand-drawn doodle collage on vintage paper — deliberately irregular, slightly clumsy doodle lines, crayon, chalk and coloured-pencil colour with dry grainy edges, the subject and a few helpers recombined like stickers, paper scraps and quick symbols, kraft, recycled or handmade paper texture, a small seal-like focal point inside large, deliberate whitespace, two to four colours from the photo turned into soft pastels (peach pink, pale blue, cream yellow, apricot, fresh green), and a few small, slightly misaligned retro typewriter words, like a page from an independent scrapbook or visual diary. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-114 or asks for pastel scrapbook, journal doodle, crayon collage or vintage-paper diary art from a photo.",
+  "short_description": "复古粉彩手账涂鸦：把照片画成牛皮纸上的粉彩蜡笔涂鸦拼贴，配打字机小字",
+  "zh-CN": {
+    "name": "复古粉彩手账涂鸦",
+    "tagline": "把照片重新画成一页带纸张呼吸感的粉彩手账涂鸦拼贴。",
+    "look": "主体用故意不规整、略笨拙的随手线条画出，颜色像蜡笔、粉笔或彩铅轻轻涂上，边缘干涩有颗粒。主体和几样小元素像贴纸、纸片或随手画的符号一样拼在一起，全部围绕一个故事。底子是牛皮纸、再生纸或手工纸的纹理，主体只是一枚小小的视觉落点，其余是有意留出的大片空白。颜色取照片里二到四种最亲切的颜色，调成蜜桃粉、浅蓝、奶油黄、杏橙、嫩绿这类柔和粉彩。文字很少，用小号、略带错位的复古打字机字，落在留白或主体旁边。",
+    "traits": ["复古纸张", "粉彩手绘", "材料拼贴", "手账涂鸦", "轻盈留白", "打字机注释"],
+    "good": [
+      "有生活小故事的照片：一杯咖啡和一本书、路边的小猫、周末的野餐篮",
+      "旅行和日常的纪念瞬间：车票和背包、海边的拖鞋、生日蛋糕",
+      "想做成手账贴图、日记配图或小红书封面的照片"
+    ],
+    "poor": [
+      "需要逐物还原或写实描摹的照片：产品图、证件照、建筑图",
+      "元素繁多、想全部塞进画面的大场景",
+      "想要光滑矢量、3D、儿童卡通或满版插画的需求"
+    ]
+  },
+  "en": {
+    "name": "Retro Pastel Scrapbook Doodles",
+    "tagline": "Redraws a photo as a pastel scrapbook doodle collage on paper that can breathe.",
+    "look": "The subject is drawn in deliberately irregular, slightly clumsy offhand lines, with colour laid on lightly in crayon, chalk or coloured pencil that leaves dry, grainy edges. The subject and a few small elements are put together like stickers, paper scraps or quick symbols, all serving one small story. The ground is kraft, recycled or handmade paper texture; the subject is only a small focal point, and the rest is wide, deliberately empty space. Two to four of the photo's friendliest colours become soft pastels such as peach pink, pale blue, cream yellow, apricot and fresh green. Text is sparse, in small, slightly misaligned retro typewriter type, placed in the space or beside the subject.",
+    "traits": ["Vintage paper", "Pastel hand drawing", "Material collage", "Scrapbook doodles", "Light whitespace", "Typewriter notes"],
+    "good": [
+      "Photos with a small everyday story: a coffee and a book, a cat by the road, a weekend picnic basket",
+      "Keepsake moments from travel and daily life: tickets and a backpack, flip-flops on the beach, a birthday cake",
+      "Photos you want as a journal sticker, diary illustration or social media cover"
+    ],
+    "poor": [
+      "Photos that need item-by-item or realistic tracing: product shots, ID photos, architectural drawings",
+      "Large scenes packed with elements you want to keep",
+      "Requests for glossy vectors, 3D, children's cartoons or full-bleed illustration"
+    ]
+  },
+  "ja": {
+    "name": "レトロ・パステル手帳ドゥードル",
+    "tagline": "写真を、紙が呼吸するようなパステルの手帳ドゥードル・コラージュとして描き直します。",
+    "look": "主役はわざと不揃いで少しぎこちない走り書きの線で描かれ、色はクレヨン、チョーク、色鉛筆で軽く塗られて、縁はかさついた粒子が残ります。主役といくつかの小さな要素は、ステッカーや紙片、さっと描いた記号のように組み合わされ、どれもひとつの小さな物語に沿っています。下地はクラフト紙、再生紙、手漉き紙の質感で、主役は小さな見どころにすぎず、残りは意図して空けた広い余白です。写真の中のいちばん親しみやすい二〜四色を、ピーチピンク、淡い青、クリームイエロー、アプリコット、若草色といった柔らかなパステルにします。文字は少なく、小さく少しずれたレトロなタイプライター書体で、余白や主役のそばに置かれます。",
+    "traits": ["レトロな紙", "パステルの手描き", "素材のコラージュ", "手帳のドゥードル", "軽やかな余白", "タイプライターの注記"],
+    "good": [
+      "暮らしの小さな物語がある写真：コーヒーと本、道ばたの子猫、週末のピクニックバスケット",
+      "旅や日常の記念の瞬間：切符とリュック、海辺のサンダル、誕生日ケーキ",
+      "手帳のステッカー、日記の挿絵、SNS のカバーにしたい写真"
+    ],
+    "poor": [
+      "ひとつずつの再現や写実的ななぞり描きが必要な写真：商品写真、証明写真、建築図面",
+      "要素が多く、全部を画面に入れたい大きな場面",
+      "つるっとしたベクター、3D、子ども向けカートゥーン、画面いっぱいのイラストを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "레트로 파스텔 스크랩북 낙서",
+    "tagline": "사진을 종이가 숨 쉬는 듯한 파스텔 다이어리 낙서 콜라주로 다시 그립니다.",
+    "look": "주인공은 일부러 고르지 않고 조금 서툰, 손 가는 대로 그은 선으로 그리고, 색은 크레용, 분필, 색연필로 가볍게 칠해 가장자리에 마른 입자가 남습니다. 주인공과 작은 요소 몇 개는 스티커, 종잇조각, 슥 그린 기호처럼 조합되며 모두 하나의 작은 이야기를 향합니다. 바탕은 크라프트지, 재생지, 수제 종이의 질감이고, 주인공은 작은 시선의 중심일 뿐 나머지는 일부러 비워 둔 넓은 여백입니다. 사진에서 가장 친근한 두세 가지에서 네 가지 색을 피치 핑크, 연한 파랑, 크림 옐로, 살구, 연둣빛 같은 부드러운 파스텔로 바꿉니다. 글자는 적고, 작고 살짝 어긋난 레트로 타자기 서체로 여백이나 주인공 옆에 놓입니다.",
+    "traits": ["레트로 종이", "파스텔 손그림", "재료 콜라주", "다이어리 낙서", "가벼운 여백", "타자기 메모"],
+    "good": [
+      "작은 일상 이야기가 있는 사진: 커피와 책, 길가의 고양이, 주말 소풍 바구니",
+      "여행과 일상의 기념 순간: 승차권과 배낭, 바닷가 슬리퍼, 생일 케이크",
+      "다이어리 스티커, 일기 삽화, SNS 커버로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "하나하나 재현하거나 사실적으로 따라 그려야 하는 사진: 제품 사진, 증명사진, 건축 도면",
+      "요소가 많고 모두 화면에 넣고 싶은 큰 장면",
+      "매끈한 벡터, 3D, 어린이 카툰, 화면을 꽉 채운 일러스트를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "خربشات باستيل سكراب بوك عتيقة",
+    "tagline": "يعيد رسم الصورة ككولاج خربشات باستيلية من دفتر قصاصات، على ورق يتنفس.",
+    "look": "يُرسم العنصر بخطوط عفوية غير منتظمة عن قصد وفيها شيء من الارتباك، ويوضع اللون بخفة بالطباشير الشمعي أو الطباشير العادي أو الأقلام الملونة، فتبقى الحواف جافة محببة. يُجمع العنصر وبضعة عناصر صغيرة كأنها ملصقات أو قصاصات ورق أو رموز سريعة، كلها في خدمة حكاية صغيرة واحدة. الأرضية ملمس ورق كرافت أو ورق معاد تدويره أو ورق يدوي؛ والعنصر ليس إلا نقطة تركيز صغيرة، والباقي فراغ واسع متروك عن قصد. تتحول لونان إلى أربعة من أودّ ألوان الصورة إلى باستيل ناعم كالوردي الخوخي والأزرق الفاتح والأصفر الكريمي والمشمشي والأخضر الطري. النص قليل، بحروف آلة كاتبة رجعية صغيرة منحرفة قليلاً، في الفراغ أو بجانب العنصر.",
+    "traits": ["ورق عتيق", "رسم باستيل يدوي", "كولاج مواد", "خربشات دفتر القصاصات", "فراغ خفيف", "ملاحظات بالآلة الكاتبة"],
+    "good": [
+      "صور فيها حكاية يومية صغيرة: قهوة وكتاب، قطة على جانب الطريق، سلة نزهة في عطلة الأسبوع",
+      "لحظات تذكارية من السفر والحياة اليومية: تذاكر وحقيبة ظهر، شبشب على الشاطئ، كعكة عيد ميلاد",
+      "صور تريدها ملصقاً لدفتر مذكرات أو رسماً ليوميات أو غلافاً لمنصات التواصل"
+    ],
+    "poor": [
+      "صور تحتاج إلى نقل كل غرض أو تتبع واقعي: صور المنتجات، صور الهوية، الرسوم المعمارية",
+      "مشاهد كبيرة مكتظة بعناصر تريد الإبقاء عليها كلها",
+      "طلب متجهات لامعة أو ثلاثي الأبعاد أو كرتون أطفال أو رسم يملأ الصفحة"
+    ]
+  }
+}
